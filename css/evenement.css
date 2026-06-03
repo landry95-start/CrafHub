@@ -1,0 +1,154 @@
+/*Style.css*/
+@import url(contact.css);
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+.header-section{
+    position: relative;
+    background-image: url('../img/IMG-20260425-WA0003.jpg');
+    background-size: cover;
+    min-height: 80vh;
+    background-position: right;
+}
+
+.header-section .head-title{
+    position: absolute;
+    left: 5%;
+    font-size: 65px;
+    width: 400px;
+}
+
+.header-section h3{
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    font-size: 25px;
+    font-family: cursive;
+    color: orangered;
+}
+
+.header-section .motivation{
+    position: absolute;
+    top: 65%;
+    left: 5%;
+    width: 40%;
+    line-height: 30px;
+    word-spacing: 5px;
+}
+
+/**/
+
+.section-title{
+    padding: 30px 60px;
+}
+
+.atelier-title{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.atelier-details{
+    display: flex;
+    font-size: 25px;
+}
+
+
+.more-atelier button{
+    padding: 10px 15px;
+    border: 2px solid green;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all ease 1s;
+}
+
+.more-atelier button:hover{
+    background-color: green;
+    color: white;
+}
+
+.card-content{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    padding: 50px 20px 20px 40px;
+    gap: 20px;
+}
+
+.card-wrapper .card-list{
+    list-style: none;
+}
+
+.card-wrapper .card-list .card-item{
+    width: 300px;
+}
+
+.card-list .card-item{
+    border-radius: 10px;
+    background: white;
+    padding: 10px 20px;
+}
+
+.card-wrapper .card-list .card-image{
+    display: block;
+    width: 100%;
+    object-fit: cover;
+    aspect-ratio: 1/1;
+}
+
+.card-item h4,h5{
+    padding: 10px 0;
+}
+
+.card-item h6{
+    font-size: 12px;
+}
+
+.card-info {
+    padding: 10px 0px;
+}
+
+.card-info{
+    display: flex;
+}
+
+.card-button{
+    padding-top: 10px;
+}
+
+.card-button button{
+    padding: 5px;
+    width: 100%;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+
+@media screen and (max-width: 700px) {
+    .section-title{
+        padding: 5px;
+    }
+
+    .header-section .head-title{
+        width: 80%;
+        font-size: 50px;
+    }
+
+    .header-section .motivation{
+        width: 90%;
+        top: 65%;
+        text-align: center;
+    }
+}

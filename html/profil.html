@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="../css/profil.css" rel="stylesheet">
+    <link href="../fontawesome-free-7.1.0-web/css/all.min.css" rel="stylesheet">
+    <script src="../javascript/crafthub.js" defer></script>
+    <title>Profil</title>
+</head>
+<body>
+    <!--nav-bars-->
+    <section id="bars">
+        <div class="navigation">
+            <div></div>
+            <div class="tobars">
+                <a href="#">Aide</a>
+                <button id="btn" class="tooltip" data-tooltip="connection"><i class="fa-solid fa-user" style="color: gray;"></i></button>
+                <button id="fiche">Fiche profil</button>
+            </div>
+        </div>
+    </section>
+   <!--Inscriptions-->
+    <section id="inscription" class="insp">
+        <div id="content-box">
+            <form>
+                <p>Please enter your details</p>
+                <h1>Welcome Back</h1>
+
+                <div class="input-box">
+                    <input type="email" placeholder="Email address" autocomplete="autocomplete" name="email" id="inscription-email" required>
+                    <span id="msg"></span>
+                </div>
+                <div class="input-box">
+                    <span id="icons">
+                        <i class="fa-regular fa-eye" style="color: #000;"></i>
+                    </span>
+                    <input type="password" name="password" required="required" placeholder="Password" id="password">
+                    <span id="message"></span>
+                </div>
+                <div class="remember">
+                    <label><input type="checkbox" class="coche">Remeber me</label>
+                    <a href="#">Forgot passsword?</a>
+                </div>
+                <button id="valid">Sign in</button>
+                <div class="choise">
+                    <h5 class="connect">Or</h5>
+                </div>
+                <div class="register">
+                    Don't have an account?<a href="#">Sign up</a>
+                </div>
+            </form>
+        </div>
+    </section>
+     <!--profil section-->
+    <section class="profil-section details-artisans" id="artisan-fiche">
+        <form id="profilInformation">
+            <div>
+                <input type="text" placeholder="entrer votre nom" id="profil-name" class="profil-details">
+            </div>
+            <div>
+                <input type="text" placeholder="entrer votre prenom" id="profil-firstname" class="profil-details">
+            </div>
+            <div>
+                <input type="text" placeholder="entrer votre numero" id="profil-tel" class="profil-details">
+            </div>
+            <div>
+                <input type="text" placeholder="entrer votre metier" id="profil-metier" class="profil-details">
+            </div>
+            <div class="profil-image">
+                <label for="profil-photo" style="font-weight: bold;">Entrer votre photo</label>
+                <input type="file" id="profil-photo" class="profil-details" accept="image/*">
+            </div>
+            <div>
+                <textarea placeholder="entrer une breve description" cols="30" rows="10" id="profil-details"></textarea>
+            </div>
+            <button type="submit" class="profil-bouton" id="profil-send">Envoyer</button>
+        </form>
+    </section>
+    <!--Profil aside-->
+    <section class="details-profil">
+        <aside class="profil-aside">
+            <h3 class="aside-title">Mon compte</h3>
+            <nav>
+                <ul>
+                    <li style="color: rgb(236, 204, 17); background: rgba(255, 255, 0, 0.3);"><i class="fa-solid fa-user" style="color: gold;"></i>Mon profil</li>
+                    <li><i class="fa-solid fa-book" style="color: gray;"></i>Mes services</li>
+                    <li><i class="fa-solid fa-star" style="color: gray;"></i>Mes avis</li>
+                    <li><i class="fa-solid fa-comment" style="color: gray;"></i>Messages</li>
+                    <li><i class="fa-solid fa-gear" style="color: gray;"></i>Parametres</li>
+                    <li style="border-bottom: 2px solid rgb(216, 212, 212);"><i class="fa-solid fa-shield-halved" style="color: gray;"></i>Securite</li>
+                    <li style="color: red;" id="deconnexion" class="count-dec" data-info="deconnectez-vous"><i class="fa-solid fa-right-from-bracket" style="color: red;"></i>Deconnexion</li>
+                </ul>
+            </nav>
+        </aside>
+        <main class="aside-main">
+            <h2 class="main-title">Mon profil</h2>
+            <p>Gerez vos informations pesonnelles et professionnelles</p>
+            <section id="section-info" class="users-info">
+                
+            </section>
+        </main>
+    </section>
+</body>
+</html>

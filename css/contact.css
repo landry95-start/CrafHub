@@ -1,0 +1,263 @@
+@import url(home.css);
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: content-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/*Accueil page*/
+
+body{
+    background-color: #F5E6D3;
+}
+
+#bars{
+    background-color: #D4C3A3;
+    box-shadow: 1px 2px 3px gray;
+}
+
+.navigation{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tobars{
+    margin-right: 60px;
+    padding: 20px;
+}
+
+
+.tobars a{
+    color: white;
+    text-decoration: none;
+}
+
+.tobars a{
+    margin-right: 10px;
+    padding-right: 10px;
+    border-right: 2px solid;
+}
+
+
+.tobars button{
+    margin-right: 10px;
+    border: none;
+    background-color: transparent;
+    color: white;
+    font-size: 17px;
+    padding-right: 12px;
+    cursor: pointer;
+}
+
+.tobars button:not(:last-child){
+    border-right: 2px solid white;
+}
+
+h1, .contact-text{
+    text-align: center;
+}
+
+h1{
+    padding: 80px 0 40px 0;
+    font-size: 70px;
+    font-family: serif;
+}
+
+.contact-text{
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+/**/
+
+.contact-section{
+    min-height: 50vh;
+}
+
+.contact-countainer{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 15%; 
+}
+
+.pb-you{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 32px 20px 0px 20px;
+    border-radius: 10px;
+}
+
+.pb-you input{
+    margin-bottom: 20px;
+    padding: 12px 16px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    outline: none;
+}
+
+.pb-you textarea{
+    margin-bottom: 20px;
+    padding-left: 5px;
+    padding-top: 8px;
+    outline: none;
+}
+
+.pb-you button{
+    padding: 10px 0;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(122, 160, 87);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.direction-contact h4{
+    text-align: center;
+}
+
+.max{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-direction{
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    max-width: 350px;
+    width: 100%;
+}
+
+.contact-direction li{
+    list-style: none;
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.contact-direction li i{
+    margin-right: 10px;
+}
+
+
+
+.map{
+    min-height: 300px;
+    margin-top: 20px;
+}
+
+/**/
+
+@media screen and (max-width: 600px) {
+    .footer-countainer{
+        min-width: 0;
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+
+    .fo-img .footer-image{
+        margin: 0 auto;
+        width: 100%;
+        text-align: center;
+    }
+
+    .fo-nav{
+        margin-top: 30px;
+    }
+
+    .fo-nav2{
+        margin: 30px 0px;
+    }
+
+    .footer-links{
+        width: 100%;
+        text-align: center;
+    }
+
+
+    .footer-links input{
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .footer-links button{
+        width: 60%;
+    }
+
+    .footer-links .footer-badge{
+        width: 100%;
+        text-align: center;
+        margin-top: 0 auto;
+    }
+
+
+    .footer-section .right{
+        flex-direction: column;
+        margin-top: 10px;
+        max-width: 0 auto;
+    }
+
+    .right .edition{
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .footer-section .right-link{
+        text-align: center;
+        width: 120%;
+    }
+
+
+    .footer-section .right-link a{
+        color: rgb(121, 16, 226);
+        
+    }
+    
+    .footer-links .footer-description{
+        width: 60%;
+    }
+
+}
+
+@media screen and (max-width: 900px) {
+
+    .tobars{
+        width: 100%;
+        margin: 0;
+    }
+
+    h1{
+        font-size: 28px;
+    }
+
+    .contact-text{
+        font: 16px;
+        padding: 0 5px;
+    }
+
+    .pb-you{
+
+        margin: 0 auto;
+        width: calc(100% - 32px);
+        max-width: 500px;
+        margin-right: 40px;
+        margin-bottom: 20px;
+        padding-bottom: 25px;
+    }
+
+   .contact-countainer{
+        flex-direction: column;
+    }
+
+    .footer-links .fo-img li a{
+        margin: 5px;
+    }
+    
+}

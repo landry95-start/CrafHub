@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="../css/home.css" rel="stylesheet">
+    <link href="../fontawesome-free-7.1.0-web/css/all.min.css" rel="stylesheet">
+    <script src="../javascript/crafthub.js" defer></script>
+    <title>Accueil</title>
+</head>
+<body>
+    <!--nav-bars-->
+    <section id="bars">
+        <div class="navigation">
+            <div></div>
+            <div class="tobars">
+                <a href="#">Aide</a>
+                <button id="btn" class="tooltip" data-tooltip="connection"><i class="fa-solid fa-user" style="color: gray;"></i></button>
+                <button id="fiche">Fiche profil</button>
+            </div>
+        </div>
+    </section>
+    <!--Inscriptions-->
+    <section id="inscription" class="insp">
+        <div id="content-box">
+            <form>
+                <p>Please enter your details</p>
+                <h1>Welcome Back</h1>
+
+                <div class="input-box">
+                    <input type="email" placeholder="Email address" autocomplete="autocomplete" name="email" id="inscription-email" required>
+                    <span id="msg"></span>
+                </div>
+                <div class="input-box">
+                    <span id="icons">
+                        <i class="fa-regular fa-eye" style="color: #000;"></i>
+                    </span>
+                    <input type="password" name="password" required="required" placeholder="Password" id="password">
+                    <span id="message"></span>
+                </div>
+                <div class="remember">
+                    <label><input type="checkbox" class="coche">Remeber me</label>
+                    <a href="#">Forgot passsword?</a>
+                </div>
+                <button id="valid">Sign in</button>
+                <div class="choise">
+                    <h5 class="connect">Or</h5>
+                </div>
+                <div class="register">
+                    Don't have an account?<a href="#">Sign up</a>
+                </div>
+            </form>
+        </div>
+    </section>
+    <!--profil section-->
+    <section class="profil-section details-artisans" id="artisan-fiche">
+        <form id="profilInformation">
+            <div>
+                <input type="text" placeholder="entrer votre nom" id="profil-name" class="profil-details">
+            </div>
+            <div>
+                <input type="text" placeholder="entrer votre prenom" id="profil-firstname" class="profil-details">
+            </div>
+            <div>
+                <input type="tel" placeholder="entrer votre numero" id="profil-tel" class="profil-details">
+            </div>
+            <div>
+                <input type="text" placeholder="entrer votre metier" id="profil-metier" class="profil-details">
+            </div>
+            <div class="profil-image">
+                <label for="profil-photo" style="font-weight: bold;">Entrer votre photo</label>
+                <input type="file" id="profil-photo" class="profil-details">
+            </div>
+            <div>
+                <textarea placeholder="entrer une breve description" cols="30" rows="10" id="profil-details"></textarea>
+            </div>
+            <button type="submit" class="profil-bouton" id="profil-send">Envoyer</button>
+        </form>
+    </section>
+    <!--Navigation links-->
+    <section id="navigation_links">
+        <nav class="nav-bar">
+            <div class="logo_bloc">
+                <img src="../img/image_1_1777072882619-removebg-preview.png" class="img_logo">
+            </div>
+            <div class="nav-link">
+                <ul>
+                    <li><i class="fa-regular fa-house"></i><a href="home.html">Accueil</a></li>
+                    <li><a href="artisans.html">Artisans</a></li>
+                    <li><a href="#">Produits</a></li>
+                    <li><a href="about.html">A propos</a></li>
+                    <li><a href="evenement.html">Evenement & Ateliers</a></li>
+                </ul>
+            </div>
+            <div class="header_action">
+                <span class="icons"><i class="fas fa-search"></i></span>
+                <input type="search" placeholder="Entrer votre recherche" name="search" class="search_bar">
+                <i class="fa-solid fa-bag-shopping" style="color: black;"></i>
+            </div>
+        </nav>
+    </section>
+    <!--Hero section-->
+    <section class="hero_section">
+        <div class="hero_content">
+            <h1>L'Artisanat</h1> 
+            <p>au centre de nos cultures</p>
+            <p>Une plateforme dediee aux artisans et aux amoureux de l'authentique.</p>
+            <h4>Decouvrez, Soutenez et valoriser le savoir faire local.</h4>
+            <button class="hero-button">Explore la foire<i class="fa-solid fa-arrow-up direction"></i></button>
+        </div>
+    </section>
+    <!--Feature section-->
+    <section class="feature-section"> 
+        <div class="feature-countainer">
+            <div class="feature-content">
+                <img src="../img/maison-removebg-preview.png" class="feature-image">
+                <h5>Decouvrir des creation uniques</h5>
+            </div>
+            <div class="feature-content">
+                <img src="../img/gettyimages-1475670282-612x612-removebg-preview.png" class="feature-image">
+                <h5>Soutenir les artisans locaux</h5>
+            </div>
+            <div class="feature-content">
+                <img src="../img/sac-removebg-preview.png" class="feature-image">
+                <h5>Acheter en toute confiance</h5>
+            </div>
+            <div class="feature-content">
+                <img src="../img/istockphoto-1366320219-612x612-removebg-preview.png" class="feature-image">
+                <h5>Regiondre une communaute</h5>
+            </div>
+        </div>
+    </section>
+    <!--Footer section-->
+    <section class="footer-section">
+        <div class="footer-countainer">
+            <div class="footer-links">
+                <div class="fo-img">
+                    <img src="../img/image_1_1777072882619-removebg-preview.png" class="footer-image">
+                    <P class="footer-description">La marketplace qui connecte les artisans talentueux et les ammateurs d'objet uniques</P>
+                    <li>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    </li>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>NAVIGATION</h4>
+                <div class="bo-footer">
+                    <li><i class="fa-solid fa-angle-right" style="color: #fff;"></i><a href="home.html">Accueil</a></li>
+                    <li><i class="fa-solid fa-angle-right" style="color: #fff;"></i><a href="about.html">A propos</a></li>
+                    <li><i class="fa-solid fa-angle-right" style="color: #fff;"></i><a href="#">Boutique</a></li>
+                    <li><i class="fa-solid fa-angle-right" style="color: #fff;"></i><a href="#">Artisans</a></li>
+                    <li><i class="fa-solid fa-angle-right" style="color: #fff;"></i><a href="evenement.html">Evenement</a></li>
+                    <li><i class="fa-solid fa-angle-right" style="color: #fff;"></i><a href="profil.html">Profil</a></li>
+                    <li><i class="fa-solid fa-angle-right" style="color: #fff;"></i><a href="contact.html">Contact</a></li>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>CATEGORIES</h4>
+                <div class="bo-footer">
+                    <li><i class="fa-solid fa-gift" style="color: goldenrod;"></i><a href="#">Decoration</a></li>
+                    <li><i class="fa-regular fa-gem" style="color: goldenrod;"></i><a href="#">Mode & Accessoires</a></li>
+                    <li><i class="fa-solid fa-palette" style="color: goldenrod;"></i><a href="#">Bijoux</a></li>
+                    <li><i class="fa-solid fa-palette" style="color: goldenrod;"></i><a href="#">Art de la table</a></li>
+                    <li><i class="fa-solid fa-palette" style="color: goldenrod;"></i><a href="#">Art & Culture</a></li>
+                    <li><i class="fa-solid fa-palette" style="color: goldenrod;"></i><a href="#">Cadeau</a></li>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>NEWSLETTER</h4>
+                <P class="footer-badge">Abonnez-vous pour recevoir nos nouveautes, offres et inspirations artisanales.</P>
+                
+                <button>S'ABONNER <i class="fa-regular fa-paper-plane" style="color: #000;"></i></button>
+            </div>
+        </div>
+        <div class="right">
+            <div>
+                <p>©2026 CraftHub. Tous droits reserves.</p>
+            </div>
+            <div class="right-link">
+                <a href="#">Mentions legales</a>
+                <a href="#">Conditions generales</a>
+                <a href="#">Politique de confidentialite</a>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

@@ -1,0 +1,150 @@
+@import url('../css/home.css');
+@import url('../css/about.css');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.details-profil{
+    display: grid;
+    grid-template-columns: 250px 1fr;
+}
+
+.profil-aside{
+    position: sticky;
+    top: 0;
+    margin-top: 20px;
+    padding-left: 10px;
+    height: 100vh;
+    border-right: 2px solid rgb(189, 186, 186);
+}
+
+.profil-aside .aside-title{
+    border: 2px solid rgb(216, 212, 212);
+    border-right: none;
+    padding: 20px 30px 20px 20px;
+}
+
+.profil-aside nav ul{
+    margin-top: 20px;
+}
+
+.profil-aside nav ul li{
+    padding: 20px 20px;
+    font-weight: bold;
+    color: rgb(173, 166, 166);
+    cursor: pointer;
+}
+
+.details-profil nav ul li i{
+    margin-right: 10px;
+}
+
+.aside-main{
+    padding: 20px 20px;
+}
+
+.aside-main .main-title{
+    padding: 12px 0px;
+}
+
+.aside-main p{
+    color: gray;
+}
+
+/**/
+
+.users-info{
+    border: 2px solid gray;
+    padding: 20px 20px;
+    margin-top: 20px;
+}
+
+.users-details{
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    padding-top: 30px;
+}
+
+.details-image{
+    width: 200px;
+}
+
+.users-image{
+    width: 100%;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.details-image #image-change{
+    transform: translateX(5px);
+    border-radius: 5px;
+    cursor: pointer;
+    border: 1px solid;
+    font-weight: bold;
+    padding: 10px 10px;
+    margin-top: 10px;
+}
+
+.photo-icons{
+    position: absolute;
+    bottom: 35%;
+    right: 62%;
+}
+
+.photo-icons i{
+    width: 60px;
+    height: 60px;
+    background-color: white;
+    padding-top: 22px;
+    border-radius: 50%;
+}
+
+.info-metier{
+    margin-top: 15px;
+    background-color: rgba(241, 202, 25, 0.863);
+    width: fit-content;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.info-description{
+    margin-top: 20px;
+    width: 400px;
+}
+
+#details-info ul{
+    margin-top: 30px;
+    list-style-type: none;
+}
+
+#details-info ul li{
+    padding: 10px 0px;
+}
+
+#details-info ul li i{
+    margin-right: 10px;
+}
+
+.count-dec::after{
+    content: attr(data-info);
+    position: absolute;
+    top: 77%;
+    right: 25%;
+    color: white;
+    background: #333;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 15px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s;
+}
+
+.count-dec:hover::after{
+    visibility: visible;
+    opacity: 1;
+}

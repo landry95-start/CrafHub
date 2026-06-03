@@ -1,0 +1,138 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: content-box;
+}
+
+body{
+    background-image: url('../img/IMG-20260425-WA0003.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: rgb(248, 229, 194);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.logo_img{
+    width: 300px;
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+.craft_img{
+    width: 100%;
+}
+
+.slogan{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 40%;
+    text-align: center;
+}
+
+.slogan h1 span{
+    color: orangered;
+}
+
+p{
+    position: absolute;
+    top: 63%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 30%;
+    line-height: 25px;
+    text-align: center;
+}
+
+button{
+    position: absolute;
+    top: 75%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    padding: 15px 60px;
+    border: none;
+    border-radius: 10px;
+    background-color: orangered;
+    color: #fff;
+    font-weight: bold;
+    font-size: 20px;
+    box-shadow: 0px 10px 10px gray;
+    cursor: pointer;
+    transition: all ease 1s;
+}
+
+button:hover{
+    background-color: rgb(9, 209, 9);
+}
+
+.fa-solid{
+    transform: rotate(90deg);
+    margin-right: 10px;
+}
+
+/*Responsive home page*/
+
+@media screen and (max-width:600px) {
+
+    body{
+        min-height: 50vh;
+    }
+
+    .slogan{
+        width: 60%;
+    }
+
+    .slogan h1{
+        font-size: 28px; 
+    }
+
+    p{ 
+        font-size: 16px;
+        width: 90%;
+        line-height:20px;
+    }
+
+    button{
+        margin-top: 20px;
+        padding: 10px 50px;
+        width: 200px;
+    }
+
+    .fa-solid{
+        margin-right: 5px;
+
+    }
+}
+
+@media (min-width:800px) and (max-width:1024px) {
+    .logo_img{
+        width: 300px;
+        position: absolute;
+        top: 37%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+    }
+
+    .slogan{
+        position: absolute;
+        top: 52%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+        width: 40%;
+        text-align: center;
+    }
+
+    p{
+        position: absolute;
+        top: 63%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+        width: 30%;
+        line-height: 25px;
+        text-align: center;
+    }
+}
